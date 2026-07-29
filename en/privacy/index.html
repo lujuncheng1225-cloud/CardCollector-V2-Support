@@ -38,11 +38,11 @@
           </section>
 
           <section>
-            <h2>2. Optional anonymous usage analytics</h2>
-            <p>Anonymous usage analytics is off by default. Only after you enable it in Settings does Folio send product events through TelemetryDeck. We use them to understand feature use, first-card onboarding completion, retention, and subscription flows. Disabling analytics stops new events from being sent.</p>
-            <p>Events may include feature actions, app version and build, system locale, selected app language, bucketed install age, install cohort week, counts and durations, plus App Store-verified subscription purchase status, plan, source, and verification path.</p>
-            <p>TelemetryDeck receives a randomly generated per-install identifier processed with SHA-256. To prevent duplicate purchase-completion events, Folio uses a transaction identifier locally to create a shortened hash. The raw transaction identifier is not sent to TelemetryDeck.</p>
-            <p>Folio does not send card names, card images, filenames, search terms, profile text, free-form input, Apple ID, full purchase receipts, or raw error messages. TelemetryDeck states that it never stores IP addresses and processes data in the European Union. See the <a class="inline-link" href="https://telemetrydeck.com/docs/guides/privacy-faq/" target="_blank" rel="noreferrer">TelemetryDeck Privacy FAQ</a>.</p>
+            <h2>2. Optional de-identified usage analytics</h2>
+            <p>Anonymous Usage Data is off by default. Folio sends de-identified product usage events through TelemetryDeck only after you enable it in Settings. We use these events to understand feature usage, onboarding and first-card completion, retention, and subscription-flow reliability. Once disabled, Folio stops sending new analytics events.</p>
+            <p>Events may include an identifier generated once per installation, stable for that installation, and processed with SHA-256; a random session identifier; feature actions; app version and build; system and app language; coarse installation cohorts; and bucketed counts and durations.</p>
+            <p>Subscription events may describe the monthly or annual plan, purchase started, pending, canceled, verified, failed, restored, or entitlement status, together with the entry source, categorized failure reason, verification path, and a hashed delivery identifier. Folio does not send raw Apple transaction identifiers, purchase receipts, price, currency, or Apple Account information.</p>
+            <p>Folio also does not send card names, card images, filenames, notes, search content, profile text, free-form input, or raw error messages. These events are not used for advertising, cross-app tracking, or identifying individuals. TelemetryDeck states that it never stores IP addresses and processes data in the European Union. See the <a class="inline-link" href="https://telemetrydeck.com/docs/guides/privacy-faq/" target="_blank" rel="noreferrer">TelemetryDeck Privacy FAQ</a>.</p>
           </section>
 
           <section>
@@ -52,13 +52,14 @@
 
           <section>
             <h2>4. App Store purchases and subscriptions</h2>
-            <p>Apple processes Folio Pro purchases, payment, renewal, refunds, and transaction verification through the App Store. Folio reads only product and subscription status needed to provide access. If you enable anonymous analytics, Folio also records the unlinked purchase-status events described above. Apple's handling of payment information is governed by its own <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">Privacy Policy</a>.</p>
+            <p>Apple processes Folio Pro purchases, payment, renewal, refunds, and transaction verification through the App Store. Folio reads only product and subscription status needed to provide access. If you enable anonymous analytics, Folio also records the unlinked purchase-flow events described above. Apple's handling of payment information is governed by its own <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">Privacy Policy</a>.</p>
           </section>
 
           <section>
-            <h2>5. Deletion and retention</h2>
-            <p>You can delete an individual card and its photos in Folio. Uninstalling Folio removes the app and its locally stored data from your device.</p>
-            <p>The queryable retention period for anonymous analytics depends on our current TelemetryDeck plan. Data beyond that period may move to cold storage instead of being immediately erased. Because events are not linked to an account or real-world identity, we generally cannot identify and remove the historical events of one person. You may still email a deletion request. Where feasible, we will request deletion of the Folio analytics namespace or relevant dataset from TelemetryDeck.</p>
+            <h2>5. Retention, opt-out, and deletion</h2>
+            <p>You can delete an individual card and its photos in Folio. Uninstalling Folio removes the app, local collection, analytics identifier, and pending-delivery state from your device.</p>
+            <p>While analytics is enabled, Folio may keep limited pending-delivery and deduplication state on the device to deliver milestone and verified purchase-completion events reliably. Transaction data participates in this state only as a hash. Disabling analytics clears unsent purchase-analytics state. Enabling it again does not backfill purchase events that occurred while analytics was off.</p>
+            <p>Turning analytics off does not automatically delete de-identified events already delivered. TelemetryDeck's queryable retention period depends on our active service plan. Data beyond that period may move to cold storage instead of being immediately erased. Because events are not linked to an account, name, email address, or Apple Account, we generally cannot match an individual request to a particular installation. You may still email a deletion request. Where data can be technically identified, we will process it or ask TelemetryDeck to delete the Folio analytics namespace or relevant dataset.</p>
           </section>
 
           <section>
@@ -68,7 +69,7 @@
 
           <section>
             <h2>7. Changes and contact</h2>
-            <p>If our data practices materially change, we will update this page and its effective date. For privacy, analytics data, or deletion questions, visit <a class="inline-link" href="/CardCollector-V2-Support/en/support/">Folio Support</a> or email <a class="inline-link" href="mailto:lujuncheng1225@gmail.com">lujuncheng1225@gmail.com</a>.</p>
+            <p>If our data practices materially change, we will update this page and its effective date. For privacy, the current analytics retention period, or deletion questions, visit <a class="inline-link" href="/CardCollector-V2-Support/en/support/">Folio Support</a> or email <a class="inline-link" href="mailto:lujuncheng1225@gmail.com">lujuncheng1225@gmail.com</a>.</p>
           </section>
         </article>
       </div>
