@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Folio（小卡集）隐私政策：本地照片、收藏资料与应用偏好的处理说明。">
+  <meta name="description" content="Folio（小卡集）隐私政策：本地收藏、可选匿名分析与 App Store 订阅的数据处理说明。">
   <title>隐私政策 · Folio（小卡集）</title>
   <link rel="stylesheet" href="/CardCollector-V2-Support/styles.css">
 </head>
@@ -14,52 +14,61 @@
       <nav aria-label="主要导航">
         <a href="/CardCollector-V2-Support/privacy/" aria-current="page">Privacy</a>
         <a href="/CardCollector-V2-Support/support/">Support</a>
+        <a href="/CardCollector-V2-Support/en/privacy/" lang="en">English</a>
       </nav>
     </header>
 
     <main>
       <header class="legal-header">
         <div><p class="eyebrow">PRIVACY POLICY</p><h1>隐私政策</h1></div>
-        <p>Folio（小卡集）以本地收藏为核心。我们不建立用户账户，不投放广告，也不使用跨应用追踪。</p>
+        <p>Folio（小卡集）以本地收藏为核心。我们不建立用户账户、不投放广告，也不进行跨应用或跨网站追踪。</p>
       </header>
 
       <div class="legal-layout">
-        <aside>生效日期<br>2026.07.27</aside>
+        <aside>生效日期<br>2026.07.30</aside>
         <article class="legal-content">
           <section>
-            <h2>1. 我们处理哪些信息</h2>
+            <h2>1. 保存在设备上的收藏内容</h2>
             <ul>
               <li>你拍摄或从相册选择的卡片正面、卡背照片。</li>
               <li>你填写的卡片名称、系列、标签、收藏日期与备注。</li>
               <li>你在应用内设置的收藏者名称、头像和显示偏好。</li>
             </ul>
+            <p>这些内容默认只保存在你的设备本地，Folio 不会将它们上传到开发者服务器，也不会提供云端备份或跨设备同步。</p>
           </section>
 
           <section>
-            <h2>2. 信息如何保存</h2>
-            <p>卡片照片、收藏资料、个人显示资料和应用偏好保存在你的设备本地。Folio 不会把这些内容上传到开发者服务器。</p>
+            <h2>2. 可选的匿名使用分析</h2>
+            <p>匿名使用数据默认关闭。只有你在“设置”中主动开启后，Folio 才会通过 TelemetryDeck 发送产品使用事件，用于了解功能使用、新手引导完成率、留存和订阅流程。关闭后，Folio 不再发送新的分析事件。</p>
+            <p>事件可能包含：功能操作、App 版本与构建号、系统语言、所选 App 语言、分桶后的安装时长、安装周、数量与耗时，以及经 App Store 验证的订阅购买状态、方案、入口和验证路径。</p>
+            <p>TelemetryDeck 接收一个随机生成、经 SHA-256 处理的单次安装标识。为避免重复记录购买完成事件，Folio 会在设备本地使用交易标识生成截短哈希；原始交易标识不会发送给 TelemetryDeck。</p>
+            <p>Folio 不会发送卡片名称、卡片图片、文件名、搜索内容、个人资料文本、自由输入内容、Apple ID、完整交易凭证或原始错误信息。TelemetryDeck 表示其不会存储 IP 地址，并在欧盟境内处理数据。详情可查看 <a class="inline-link" href="https://telemetrydeck.com/docs/guides/privacy-faq/" target="_blank" rel="noreferrer">TelemetryDeck Privacy FAQ</a>。</p>
           </section>
 
           <section>
             <h2>3. 相机与相册权限</h2>
-            <p>相机权限仅用于拍摄实体卡；相册权限仅用于选择你主动导入的卡片照片。未经你的操作，Folio 不会读取或收集其他照片。</p>
+            <p>相机权限仅用于拍摄实体卡；相册权限仅用于选择你主动导入的卡片照片。未经你的操作，Folio 不会读取或收集其他照片。你可以随时在 iOS“设置”中更改权限。</p>
           </section>
 
           <section>
-            <h2>4. 追踪、广告与第三方分析</h2>
-            <p>Folio 不展示广告，也不进行跨应用或跨网站追踪。匿名使用数据默认关闭；只有你在“设置”中主动开启后，Folio 才会通过隐私友好的 TelemetryDeck 服务发送产品使用事件。</p>
-            <p>这些事件可能包含随机生成并经 SHA-256 处理的单次安装标识、功能操作、应用版本与构建号、设备语言、所选应用语言，以及分桶后的安装时长、数量和耗时。Folio 不会发送卡片名称、图片、文件名、搜索内容、个人资料文本、自由输入内容或原始错误信息。你可以随时在设置中关闭匿名使用数据。</p>
-            <p>这些信息仅用于了解功能使用、新手引导完成率、留存与订阅流程，不用于广告或识别个人。更多信息可查看 <a class="inline-link" href="https://telemetrydeck.com/privacy/">TelemetryDeck 隐私说明</a>。</p>
+            <h2>4. App Store 购买与订阅</h2>
+            <p>Folio Pro 的购买、付款、续订、退款和交易验证由 Apple 通过 App Store 处理。Folio 只读取提供功能权益所需的产品与订阅状态，并在你开启匿名分析后记录上述不关联身份的购买状态事件。Apple 对支付信息的处理适用其自身的 <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">隐私政策</a>。</p>
           </section>
 
           <section>
             <h2>5. 删除与保留</h2>
             <p>你可以在应用内删除单张卡片及其照片。卸载 Folio 会移除应用及其保存在设备上的本地数据。</p>
+            <p>匿名分析数据的可查询保留期限取决于我们使用的 TelemetryDeck 套餐；超过该期限的数据可能进入冷存储，而不是立即永久删除。由于这些事件不与账户或真实身份关联，我们通常无法识别并删除某一自然人的单条历史事件。你仍可通过支持邮箱提出删除请求；在可行情况下，我们会针对 Folio 的分析命名空间或相关数据集向 TelemetryDeck 申请删除。</p>
           </section>
 
           <section>
-            <h2>6. 政策更新与联系我们</h2>
-            <p>如果处理方式发生实质变化，我们会更新本页面和生效日期。对隐私或数据处理有疑问，请前往 <a class="inline-link" href="/CardCollector-V2-Support/support/">Folio 支持中心</a>。</p>
+            <h2>6. 追踪、广告与出售数据</h2>
+            <p>Folio 不展示第三方广告，不进行跨应用或跨网站追踪，也不出售个人数据。Folio 不使用用于广告追踪的标识符。</p>
+          </section>
+
+          <section>
+            <h2>7. 政策更新与联系我们</h2>
+            <p>如果处理方式发生实质变化，我们会更新本页面和生效日期。对隐私、分析数据或删除请求有疑问，请前往 <a class="inline-link" href="/CardCollector-V2-Support/support/">Folio 支持中心</a>，或发送邮件至 <a class="inline-link" href="mailto:lujuncheng1225@gmail.com">lujuncheng1225@gmail.com</a>。</p>
           </section>
         </article>
       </div>
