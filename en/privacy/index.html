@@ -25,7 +25,7 @@
       </header>
 
       <div class="legal-layout">
-        <aside>EFFECTIVE DATE<br>2026.08.22</aside>
+        <aside>EFFECTIVE DATE<br>2026.09.20</aside>
         <article class="legal-content">
           <section>
             <h2>1. Collection data stored on your device</h2>
@@ -42,6 +42,8 @@
             <p>The mainland China version allows the on-device library to be used without signing in. When you choose to sign in, purchase or restore Folio Pro benefits, or manage the account, you can use a +86 phone number and SMS code for sign-in or registration. If the number is not registered, verification creates a Folio account. Tencent CloudBase identity services in the Shanghai region process the phone number. The app stores the session in the device Keychain and does not display the phone number publicly.</p>
             <p>Folio creates a stable internal UID and stores account mappings, device records, consent records, and a limited set of product events in Shanghai. Events include successful sign-in, first card creation, successful capture, and paywall presentation. They support account security, troubleshooting, and product improvement, and do not contain card names, card or photo content, notes, search text, contacts, or raw verification codes.</p>
             <p>The mainland China Release build currently does not enable TelemetryDeck and does not send these account events to an overseas analytics service. We will update this policy and in-app disclosure before that practice changes.</p>
+            <p>In versions that support it, Anonymous Usage Analytics is off by default. Only after you turn it on will Folio create a random installation identifier and send the app version, event time, and these events to Tencent CloudBase in Shanghai: session started, onboarding started, capture started, first card created, capture succeeded, onboarding completed, card opened, search opened, search submitted, search result opened, paywall viewed, and purchase started. Some events include only predefined entry-point, plan, count, position, or duration buckets; no free text is sent. Folio does not backfill activity from before consent or include your phone number, Folio account UID, card names, photos, notes, search text, language, or location.</p>
+            <p>Raw anonymous events are retained for no more than 180 days. Irreversible aggregates that meet the minimum sample threshold may be retained for up to 24 months. You can turn analytics off in Settings at any time; Folio then stops sending events, clears its pending local queue, and requests deletion of raw events associated with that random installation identifier. Aggregates already formed above the minimum sample threshold may remain because they cannot be traced back to an installation and contain neither an installation identifier nor a Folio account identifier.</p>
           </section>
 
           <section>
@@ -52,6 +54,7 @@
           <section>
             <h2>4. App Store purchases and subscriptions</h2>
             <p>Apple processes Folio Pro purchases, payment, renewal, refunds, and transaction verification through the App Store. To prevent entitlements from being shared with the wrong Folio account, Folio associates the internal UID with verified transactions using Apple's appAccountToken and reads product, subscription status, and expiration. Folio does not receive your Apple Account password or full payment-card details. Apple's handling of payment information is governed by its own <a class="inline-link" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">Privacy Policy</a>.</p>
+            <p>Once server-side subscription notifications are enabled, Folio will also validate Apple's signature and app identity, then record the transaction ID, product, purchase or renewal time, refund or revocation status, and available account association for administrator-only aggregate reporting and notification-gap checks. An in-app “purchase successful” message is not counted as a verified transaction. Folio does not receive payment amounts or card details for this reporting.</p>
           </section>
 
           <section>
