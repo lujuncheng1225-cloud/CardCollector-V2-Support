@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Help for Folio capture, saving, Pro subscriptions, purchase restoration, and local data.">
+  <meta name="description" content="Help for Folio 1.2 capture, saving, showcase clip export, Pro subscriptions, purchase restoration, cloud sync, and account deletion.">
   <title>User Support · Folio</title>
   <link rel="stylesheet" href="/CardCollector-V2-Support/styles.css">
 </head>
@@ -25,7 +25,7 @@
       </header>
 
       <div class="legal-layout">
-        <aside>CURRENT VERSION<br>Folio 1.0</aside>
+        <aside>CURRENT VERSION<br>Folio 1.2</aside>
         <article class="legal-content">
           <section>
             <h2>No photo appears after capture</h2>
@@ -37,33 +37,37 @@
           </section>
 
           <section>
-            <h2>Saving fails or times out</h2>
-            <p>The failure screen keeps the current photos and entered details. Choose “Try Again,” or return to review and save once more. If the issue repeats, confirm that your device has enough free storage.</p>
+            <h2>Saving fails, times out, or showcase clip export fails</h2>
+            <p>The save failure screen keeps the current photos and entered details. Choose “Try Again,” or return to review and save once more. When exporting a 3s showcase clip or Live Photo, confirm Folio has permission to add to Photos, keep the app in the foreground during GPU rendering, and ensure your device has enough free storage.</p>
           </section>
 
           <section>
             <h2>Purchase, restore, or manage Folio Pro</h2>
             <p>Folio Pro offers monthly and annual auto-renewable subscriptions. Prices and currencies are localized by the App Store and shown before purchase. After confirmation, payment is charged to your Apple Account. The subscription renews for the selected billing period unless canceled before the next renewal. After cancellation, Pro access remains available until the end of the current paid period.</p>
-            <p>Restoring purchases does not create a new charge. Sign in to the same Folio Account associated with the purchase and use the same Apple Account used for the original transaction. Then choose “Restore Purchases” on the Folio Pro screen. If a purchase is pending, wait for approval from Apple or the family organizer.</p>
+            <p>Restoring purchases does not create a new charge. Sign in to the same Folio Account associated with the purchase and use the same Apple Account used for the original transaction, then choose “Restore Purchases” on the Folio Pro screen so StoreKit 2 syncs your verified entitlement. If a purchase is pending, wait for approval from Apple or the family organizer.</p>
             <p>To manage or cancel, choose “Manage Subscription” in Folio Pro or open iPhone Settings → your name → Subscriptions. Refund requests are reviewed by Apple at <a class="inline-link" href="https://reportaproblem.apple.com/" target="_blank" rel="noreferrer">reportaproblem.apple.com</a>.</p>
             <p>If access is still missing after a restore, restart Folio and restore again. Contact us below if the issue continues. Never send an Apple Account password or complete payment credentials.</p>
           </section>
 
           <section>
-            <h2>Delete local collection data</h2>
-            <p>Delete an individual card from its detail page. Before uninstalling Folio, export a complete library from Settings → Backup &amp; Restore and keep the backup on another device or in cloud storage. After reinstalling, import it from the same screen. Folio does not currently provide automatic cloud backup or automatic cross-device sync.</p>
+            <h2>Manage, sync, and delete collection data</h2>
+            <ul>
+              <li><strong>Local-only (never signed in):</strong> Cards, photos, and notes stay solely on the current device (uninstalling Folio removes local records while original photos in iOS Photos stay intact). Release builds with cloud sync enabled do not provide an account snapshot backup entry before sign-in; sign in to a Folio account if you need cloud sync, snapshot backups, or partition export (in builds with cloud sync disabled, export is available in Settings → Backup &amp; Restore).</li>
+              <li><strong>Signed-in account cloud sync &amp; export:</strong> Archived cards, front/back originals, notes, favorites, categories, profile details, and referenced custom card backs sync privately to your Folio account across iPhone, iPad, and the read-only Web album (<code>app.foliocard.cn/album</code>). Drafts and unarchived originals do not participate in regular sync; from the account sync detail screen you can separately use Snapshot Backup &amp; Restore (which includes drafts) or export local data and unsynced queues.</li>
+              <li><strong>Deleting an individual card:</strong> On a signed-in account, deleting a card from its detail screen syncs across your signed-in devices and keeps the item in Account &amp; Sync → Trash for a 30-day recovery window (image objects still referenced by other records or retained snapshots may remain until those references or the account are deleted; original photos in iOS Photos are unaffected).</li>
+            </ul>
           </section>
 
           <section>
             <h2>Sign in, sign out, or delete a Folio account</h2>
-            <p>The on-device library does not require sign-in. When you choose to sign in, purchase or restore Folio Pro benefits, or manage the account, the mainland China version uses a +86 phone number and SMS code. Verification creates an account when the number is not already registered. Never share the code with anyone.</p>
-            <p>Signing out does not delete the account or local collection. To permanently delete the account, open Folio Settings → Folio Account → Delete Folio Account, request a second code, and confirm. The authentication account is deleted immediately and UID-linked account records enter a deletion queue planned to complete within seven days. Local cards, photos, and notes remain on the device.</p>
+            <p>The on-device library does not require sign-in. When you choose to sign in, sync across devices, purchase or restore Folio Pro benefits, or manage an account, you may use Sign in with Apple, an email code, or a +86 phone number with SMS code (as shown in the app). Never share verification codes with anyone.</p>
+            <p><strong>Signing out</strong> hides and retains your local account partition on the device and <strong>does not delete</strong> your account or cloud data. To permanently delete your account, open Profile → Settings → Folio Account → Delete Folio Account, complete secondary verification, and confirm. After confirmation, the authentication account is deleted according to your sign-in method (immediately for phone or email; asynchronously by the background worker for Sign in with Apple), <strong>the local account partition on the current device is cleared</strong> (export any needed data from the account sync screen first), and UID-linked cloud cards, image objects, records, and cloud snapshot backups enter a deletion queue planned to complete within seven days.</p>
             <p>Account deletion does not automatically cancel an App Store subscription. Cancel first in Folio Pro or <a class="inline-link" href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noreferrer">Apple subscription management</a>. If deletion remains incomplete for more than seven days, email us.</p>
           </section>
 
           <section class="callout">
             <h2>Still need help?</h2>
-            <p>Include your device model, iOS version, the steps that led to the issue, and whether it concerns sign-in, account deletion, capture, saving, subscription, or restoring a purchase. Do not upload private card photos, SMS codes, full transaction receipts, or an Apple Account password.</p>
+            <p>Include your device model, iOS version, the steps that led to the issue, and whether it concerns sign-in, sync, account deletion, capture, export, subscription, or restoring a purchase. Do not upload private card photos, verification codes, full transaction receipts, or an Apple Account password.</p>
             <p>GitHub Issues are public. For privacy, analytics-deletion, or transaction concerns, contact us only by email and do not open a public issue.</p>
             <p><a class="inline-link" href="mailto:lujuncheng1225@gmail.com">lujuncheng1225@gmail.com</a></p>
             <a class="action inverse" href="https://github.com/lujuncheng1225-cloud/CardCollector-V2-Support/issues/new" target="_blank" rel="noreferrer">Submit a public support request ↗</a>

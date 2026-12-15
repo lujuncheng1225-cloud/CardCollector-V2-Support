@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Folio（小卡集）拍摄、保存、Pro 订阅、恢复购买与本地资料的使用帮助。">
+  <meta name="description" content="Folio（小卡集）1.2 拍摄、保存、摇光影片导出、Pro 订阅、恢复购买、云同步与账号删除使用帮助。">
   <title>使用支持 · Folio（小卡集）</title>
   <link rel="stylesheet" href="/CardCollector-V2-Support/styles.css">
 </head>
@@ -25,7 +25,7 @@
       </header>
 
       <div class="legal-layout">
-        <aside>CURRENT VERSION<br>Folio 1.0</aside>
+        <aside>CURRENT VERSION<br>Folio 1.2</aside>
         <article class="legal-content">
           <section>
             <h2>拍摄后没有看到照片</h2>
@@ -37,33 +37,37 @@
           </section>
 
           <section>
-            <h2>封存失败或处理超时</h2>
-            <p>失败页会保留当前照片与填写内容。你可以选择“重试封存”，或返回校对后再次保存。如果连续失败，请确认设备有足够的可用存储空间。</p>
+            <h2>封存失败、超时或导出摇光影片失败</h2>
+            <p>封存失败页会保留当前照片与填写内容。你可以选择“重试封存”，或返回校对后再次保存。导出 3 秒摇光影片或 Live Photo 时，请确认系统已允许 Folio 写入“照片”图库、保持应用在前台并预留足够设备空间。</p>
           </section>
 
           <section>
             <h2>购买、恢复与管理 Folio Pro</h2>
             <p>Folio Pro 提供月度和年度两种自动续订方案。实际价格和币种以购买页显示的 App Store 本地化信息为准。确认购买后，费用由 Apple 从你的 Apple Account 扣取。除非你在下一次续订前取消，订阅会按所选周期自动续订；取消后，Pro 权益会持续到当前已付款周期结束。</p>
-            <p>恢复购买不会重复扣款。请登录购买时关联的同一个 Folio 账号，并使用最初购买时的同一 Apple Account，然后在 Folio Pro 页面选择“恢复购买”。如购买显示“等待确认”，请等待 Apple 或家庭组织者完成批准。</p>
+            <p>恢复购买不会重复扣款。请登录购买时关联的同一个 Folio 账号，并使用最初购买时的同一 Apple Account，然后在 Folio Pro 页面选择“恢复购买”。系统会验证 StoreKit 2 订阅状态并同步至当前账号。如购买显示“等待确认”，请等待 Apple 或家庭组织者完成批准。</p>
             <p>你可以在 Folio Pro 页面选择“管理订阅”，或前往 iPhone“设置”→你的姓名→“订阅”进行管理。退款申请由 Apple 审核，可前往 <a class="inline-link" href="https://reportaproblem.apple.com/" target="_blank" rel="noreferrer">reportaproblem.apple.com</a> 提交。</p>
             <p>如果恢复后仍未生效，请重启 Folio 并再次恢复；仍有问题时可通过下方支持渠道联系我们。请勿发送 Apple Account 密码或完整支付凭证。</p>
           </section>
 
           <section>
-            <h2>删除本地收藏资料</h2>
-            <p>单张卡片可以在卡片详情页删除。卸载 Folio 前，建议先前往“设置”→“备份与恢复”导出完整卡册，并将备份保存在其他设备或云盘中。重新安装后可从同一入口导入恢复。Folio 当前不提供自动云端备份或自动跨设备同步。</p>
+            <h2>管理、同步与删除收藏资料</h2>
+            <ul>
+              <li><strong>从未登录的本机资料：</strong>所有卡片、照片与备注仅保存在当前设备（卸载应用会移除本机资料，手机相册中的原图不受影响）。开启云同步的正式版在未登录状态下不提供账号快照备份入口；如需云同步、快照备份或导出本机分区资料，请先登录 Folio 账号（在关闭云同步的版本中，可通过“设置 → 备份与恢复”导出）。</li>
+              <li><strong>已登录账号的云同步与备份：</strong>已入册卡片、正反面原图、备注、心选、分类、资料与引用的自定义卡背会自动同步至你的 Folio 账号，支持在 iPhone、iPad 与只读网页卡册（<code>app.foliocard.cn/album</code>）间访问；草稿与未入册原图不参与日常同步，可在账号同步详情页的“快照备份与恢复”中另行备份（含草稿）或手工导出本机资料与未同步队列。</li>
+              <li><strong>删除单张卡片：</strong>已登录同步账号在详情页删除单卡后，删除会同步到其他已登录设备，并在“账号与同步 → 回收站”提供 30 天恢复窗口（仍被其他记录或历史快照引用的图片对象可能保留至相关引用清除或账号删除；手机相册原图不受影响）。</li>
+            </ul>
           </section>
 
           <section>
             <h2>登录、退出与删除 Folio 账号</h2>
-            <p>本地卡册无需登录。你选择登录、购买或恢复 Folio Pro 权益、管理账号时，中国大陆版本使用 +86 手机号和短信验证码；未注册号码验证成功后会自动创建账号。请勿把验证码提供给任何人。</p>
-            <p>退出登录不会删除账号或本机卡册。要永久删除账号，请进入 Folio“设置”→“Folio 账号”→“删除 Folio 账号”，获取二次验证码后确认。认证账号会立即删除，与 UID 关联的账号记录进入最长 7 日的删除队列。本机卡片、照片和笔记不会随账号删除。</p>
+            <p>未登录可使用本地卡册。当你选择登录、跨设备同步、购买或恢复 Folio Pro 权益或管理账号时，可使用 Sign in with Apple、邮箱验证码或 +86 手机号短信验证码（以应用内显示为准）。请勿把验证码提供给任何人。</p>
+            <p><strong>退出登录</strong>只会隐藏并保留当前设备的本机账号分区，<strong>不会删除</strong>账号或云端资料。要永久删除账号，请前往 Folio“我的 → 设置 → Folio 账号 → 删除 Folio 账号”，完成对应身份的二次验证并确认。确认后认证账号会按对应方式删除（手机号或邮箱立即删除，Sign in with Apple 由后台任务异步删除），<strong>当前设备的该账号本机分区会被清理</strong>（删除前请先在账号同步详情页手工导出所需资料），与 UID 关联的云端卡片、图片对象、记录与云端快照备份会进入后台清理队列，计划在 7 日内清除。</p>
             <p>删除账号不会自动取消 App Store 订阅。请先在 Folio Pro 或 Apple 的<a class="inline-link" href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noreferrer">订阅管理</a>中取消。若删除超过 7 日仍未完成，请通过邮件联系我们。</p>
           </section>
 
           <section class="callout">
             <h2>仍然需要帮助？</h2>
-            <p>提交问题时请注明设备型号、iOS 版本、发生步骤，以及是否为登录、删号、拍摄、保存、订阅或恢复购买问题。请勿上传私人卡片照片、短信验证码、完整交易凭证或 Apple Account 密码。</p>
+            <p>提交问题时请注明设备型号、iOS 版本、发生步骤，以及是否为登录、同步、删号、拍摄、导出、订阅或恢复购买问题。请勿上传私人卡片照片、验证码、完整交易凭证或 Apple Account 密码。</p>
             <p>GitHub Issues 是公开页面。涉及隐私、分析删除或交易的问题，请只通过邮件联系，不要提交公开 Issue。</p>
             <p><a class="inline-link" href="mailto:lujuncheng1225@gmail.com">lujuncheng1225@gmail.com</a></p>
             <a class="action inverse" href="https://github.com/lujuncheng1225-cloud/CardCollector-V2-Support/issues/new" target="_blank" rel="noreferrer">提交公开支持请求 ↗</a>
